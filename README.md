@@ -82,20 +82,11 @@ Everything profiled for Airbyte is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Arazzo workflows (10)
+#### AsyncAPI (1)
 
-Multi-step workflows that chain operations into a business task.
+Event-driven and webhook contracts.
 
-- [Airbyte Bootstrap an Application and Access Token](https://apis.io/arazzos/airbyte/airbyte-application-token-bootstrap-workflow/)
-- [Airbyte Find and Cancel a Running Job](https://apis.io/arazzos/airbyte/airbyte-cancel-running-job-workflow/)
-- [Airbyte Create and Verify a Destination](https://apis.io/arazzos/airbyte/airbyte-destination-create-verify-workflow/)
-- [Airbyte Find a Connection and Trigger Its Sync](https://apis.io/arazzos/airbyte/airbyte-find-connection-and-sync-workflow/)
-- [Airbyte Provision a Full Data Pipeline](https://apis.io/arazzos/airbyte/airbyte-provision-pipeline-workflow/)
-- [Airbyte Reset a Connection and Re-Sync](https://apis.io/arazzos/airbyte/airbyte-reset-and-resync-workflow/)
-- [Airbyte Create and Verify a Source](https://apis.io/arazzos/airbyte/airbyte-source-create-verify-workflow/)
-- [Airbyte Create a Tag and Apply It to a Connection](https://apis.io/arazzos/airbyte/airbyte-tag-connection-workflow/)
-- [Airbyte Trigger a Sync and Poll to Completion](https://apis.io/arazzos/airbyte/airbyte-trigger-sync-and-poll-workflow/)
-- [Airbyte Bootstrap a Workspace](https://apis.io/arazzos/airbyte/airbyte-workspace-bootstrap-workflow/)
+- [Airbyte Webhooks](https://apis.io/asyncapis/airbyte/airbyte-webhooks/)
 
 #### GraphQL (1)
 
@@ -251,10 +242,11 @@ Postman and Open Collection request collections.
 - [airbyte-api Applications public_groups API](https://apis.io/collections/airbyte/open-airbyte-public-groups-api/)
 - …and 63 more published on APIs.io
 
-#### Overlays (25)
+#### Overlays (28)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Airbyte Airbyte Marketing Site Api Phrasing Overlay](https://apis.io/overlays/airbyte/airbyte-airbyte-marketing-site-api-phrasing-overlay/)
 - [Airbyte Openapi Overlay](https://apis.io/overlays/airbyte/airbyte-openapi-overlay/)
 - [Airbyte Public Api Phrasing Overlay](https://apis.io/overlays/airbyte/airbyte-public-api-phrasing-overlay/)
 - [Airbyte Public Applications Api Phrasing Overlay](https://apis.io/overlays/airbyte/airbyte-public-applications-api-phrasing-overlay/)
@@ -279,7 +271,7 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Airbyte Public Streams Api Phrasing Overlay](https://apis.io/overlays/airbyte/airbyte-public-streams-api-phrasing-overlay/)
 - [Airbyte Public Tags Api Phrasing Overlay](https://apis.io/overlays/airbyte/airbyte-public-tags-api-phrasing-overlay/)
 - [Airbyte Public Users Api Phrasing Overlay](https://apis.io/overlays/airbyte/airbyte-public-users-api-phrasing-overlay/)
-- [Airbyte Public Workspaces Api Phrasing Overlay](https://apis.io/overlays/airbyte/airbyte-public-workspaces-api-phrasing-overlay/)
+- …and 3 more published on APIs.io
 
 #### Governance rules (3)
 
@@ -344,46 +336,42 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 77.5** — exemplar · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 69.1** — exemplar · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.7 |
-| Contract quality | 51.1 |
-| Contract governance | 37.9 |
-| Operational transparency | 71.4 |
-| Developer ergonomics | 95.7 |
-| Access clarity | 97.9 |
+| Discoverability | 75.0 |
+| Contract quality | 53.7 |
+| Contract governance | 31.8 |
+| Operational transparency | 60.5 |
+| Developer ergonomics | 92.1 |
+| Access clarity | 60.5 |
 
-**Agent readiness 44.2** — agent-ready (gated down from agent-native)
+**Agent readiness 39.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | na |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
-| Idempotency | na |
+| Idempotency | — |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | na |
+| Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 45.1** — Horizontal (data, software, accessibility, platform)
 
