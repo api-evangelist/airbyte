@@ -82,6 +82,21 @@ Everything profiled for Airbyte is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Arazzo workflows (10)
+
+Multi-step workflows that chain operations into a business task.
+
+- [Airbyte Bootstrap an Application and Access Token](https://apis.io/arazzos/airbyte/airbyte-application-token-bootstrap-workflow/)
+- [Airbyte Find and Cancel a Running Job](https://apis.io/arazzos/airbyte/airbyte-cancel-running-job-workflow/)
+- [Airbyte Create and Verify a Destination](https://apis.io/arazzos/airbyte/airbyte-destination-create-verify-workflow/)
+- [Airbyte Find a Connection and Trigger Its Sync](https://apis.io/arazzos/airbyte/airbyte-find-connection-and-sync-workflow/)
+- [Airbyte Provision a Full Data Pipeline](https://apis.io/arazzos/airbyte/airbyte-provision-pipeline-workflow/)
+- [Airbyte Reset a Connection and Re-Sync](https://apis.io/arazzos/airbyte/airbyte-reset-and-resync-workflow/)
+- [Airbyte Create and Verify a Source](https://apis.io/arazzos/airbyte/airbyte-source-create-verify-workflow/)
+- [Airbyte Create a Tag and Apply It to a Connection](https://apis.io/arazzos/airbyte/airbyte-tag-connection-workflow/)
+- [Airbyte Trigger a Sync and Poll to Completion](https://apis.io/arazzos/airbyte/airbyte-trigger-sync-and-poll-workflow/)
+- [Airbyte Bootstrap a Workspace](https://apis.io/arazzos/airbyte/airbyte-workspace-bootstrap-workflow/)
+
 #### AsyncAPI (1)
 
 Event-driven and webhook contracts.
